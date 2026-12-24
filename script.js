@@ -117,6 +117,12 @@ Object.assign(languageMap, {
   '.method-step:nth-child(4) p': ['核对数据和结果，留下模板、SOP、知识库和下一次可以复用的资产。', 'Check the data and leave templates, SOPs, knowledge and reusable assets.']
 });
 
+Object.assign(languageMap, {
+  '.timeline-item:nth-child(1) .timeline-date': ['2025.09 — 至今', '2025.09 — Present'],
+  '.timeline-item:nth-child(2) .timeline-date': ['2023.11 — 2025.08', '2023.11 — 2025.08'],
+  '.timeline-item:nth-child(3) .timeline-date': ['2022.01 — 2023.11', '2022.01 — 2023.11']
+});
+
 const cardEnglish = [
   ['企业微信 AI 采购助手', 'WeCom AI procurement assistant'],
   ['采购与供应商数据自动化', 'Procurement and supplier data automation'],
