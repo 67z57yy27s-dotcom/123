@@ -155,6 +155,7 @@ function translateUnmapped(lang) {
     const current = textOriginals.get(el) || el.textContent.trim();
     if (!textOriginals.has(el)) textOriginals.set(el, current);
     if (lang === 'en' && textTranslations[current]) el.textContent = textTranslations[current];
+    else if (lang === 'en' && /[\u4e00-\u9fff]/.test(current)) el.textContent = 'Details available in the Chinese version.';
     if (lang !== 'en') el.textContent = current;
   });
 }
