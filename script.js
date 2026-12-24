@@ -80,8 +80,84 @@ Object.assign(languageMap, {
   '.toolkit-grid article:nth-child(2) p': ['Python、Excel、接口取数、清洗、分析和校验。', 'Python, Excel, API data, cleaning, analysis and validation.'],
   '.toolkit-grid article:nth-child(3) h3': ['AI 与自动化', 'AI and automation'],
   '.toolkit-grid article:nth-child(3) p': ['企业微信机器人、自动化任务、知识库与模型调用。', 'WeCom bots, scheduled automation, knowledge bases and model workflows.'],
-  '.method-flow': ['理解现场 → 拆解流程 → 构建工具 → 校验结果 → 留下可复用资产', 'Understand context → map the process → build the tool → validate the result → leave a reusable asset']
+  '.method-flow': ['理解现场 → 拆解流程 → 构建工具 → 校验结果 → 留下可复用资产', 'Understand context → map the process → build the tool → validate the result → leave a reusable asset'],
+  '#about .about-intro .lead': ['我是 HRBP、培训与发展、人事行政管理者，也是一名把 AI 放进业务流程的人。', 'I am an HRBP and people operations partner who puts AI into business workflows.'],
+  '#about .about-intro p:nth-child(2)': ['我在电商、互联网和金融团队里做过招聘、培训、绩效、员工关系和组织管理。现在更关注业务现场：哪里重复、哪里容易错、哪里需要更快得到可靠结果，就从哪里开始改造。', 'I have worked across e-commerce, technology and finance on hiring, learning, performance, employee relations and organization management. I start with the work that is repetitive, error-prone or too slow.'],
+  '#about .about-intro p:nth-child(3)': ['我不把 AI 当成独立工具，而是把它嵌入流程：定义问题、取数、设计步骤、调用模型或脚本、核验结果，再沉淀成团队可以继续使用的模板、SOP 或系统。', 'I do not treat AI as a separate tool. I embed it in the workflow: define the problem, collect data, design the steps, run models or scripts, verify the result, and leave a reusable template, SOP or system.'],
+  '.strength:nth-child(1) h3': ['AI 业务流程改造', 'AI workflow redesign'],
+  '.strength:nth-child(1) p': ['从问题定义到工具落地，建立可复用自动化闭环，减少重复人工。', 'Build reusable automation loops from problem definition to tool delivery.'],
+  '.strength:nth-child(2) h3': ['HR 体系建设', 'HR systems'],
+  '.strength:nth-child(2) p': ['串联招聘、培训、绩效、员工关系与离职，打通人才管理流程。', 'Connect hiring, learning, performance, employee relations and offboarding.'],
+  '.strength:nth-child(3) h3': ['数据与绩效运营', 'People data and performance'],
+  '.strength:nth-child(3) p': ['用数据校验、分析报表和指标设计，把业务现象变成管理判断。', 'Turn business signals into management decisions with validated data and clear metrics.'],
+  '.strength:nth-child(4) h3': ['知识沉淀与团队赋能', 'Knowledge and enablement'],
+  '.strength:nth-child(4) p': ['把经验写成平台、模板和标准，让团队可以复用和交接。', 'Turn experience into platforms, templates and standards the team can reuse and hand over.'],
+  '.work-style-heading h3': ['和我合作，通常会得到一套能继续运行的解决方案。', 'Working with me usually leaves a solution the team can keep running.'],
+  '.work-style-item:nth-child(1) h4': ['先厘清再行动', 'Clarify before acting'],
+  '.work-style-item:nth-child(1) p': ['面对模糊需求，先拆问题、口径和责任边界。', 'Break down the problem, definitions and ownership before acting.'],
+  '.work-style-item:nth-child(2) h4': ['重视结果闭环', 'Close the loop'],
+  '.work-style-item:nth-child(2) p': ['从取数、执行到校验和交付，确保结果能被复核。', 'Make the result reviewable from data collection through delivery.'],
+  '.work-style-item:nth-child(3) h4': ['把复杂事讲清楚', 'Make complexity clear'],
+  '.work-style-item:nth-child(3) p': ['在管理层、一线员工和工具之间翻译需求。', 'Translate needs between leaders, frontline teams and tools.'],
+  '.work-style-item:nth-child(4) h4': ['让经验可以复用', 'Make experience reusable'],
+  '.work-style-item:nth-child(4) p': ['沉淀成 SOP、模板、看板或培训材料。', 'Leave an SOP, template, dashboard or training asset.'],
+  '.work-map-item:nth-child(1) h3': ['理解现场', 'Understand context'],
+  '.work-map-item:nth-child(1) p': ['从业务问题、数据来源和协作关系开始。', 'Start with the business problem, data sources and working relationships.'],
+  '.work-map-item:nth-child(2) h3': ['构建工具', 'Build the tool'],
+  '.work-map-item:nth-child(2) p': ['用模型、脚本、接口和机器人把流程跑起来。', 'Use models, scripts, APIs and bots to run the workflow.'],
+  '.work-map-item:nth-child(3) h3': ['让团队复用', 'Enable the team'],
+  '.work-map-item:nth-child(3) p': ['用校验、SOP、培训和知识平台留下交付物。', 'Leave a handover package with checks, SOPs, training and knowledge.'],
+  '.method-step:nth-child(1) h3': ['定义问题', 'Define the problem'],
+  '.method-step:nth-child(1) p': ['先确认真正要解决的业务结果，避免为了使用工具而使用工具。', 'Confirm the business outcome before choosing a tool.'],
+  '.method-step:nth-child(2) h3': ['拆解流程', 'Map the process'],
+  '.method-step:nth-child(2) p': ['把输入、判断、动作、异常和责任人写清楚，让流程可以被检查。', 'Make inputs, decisions, actions, exceptions and owners explicit.'],
+  '.method-step:nth-child(3) h3': ['AI 与自动化', 'AI and automation'],
+  '.method-step:nth-child(3) p': ['选择大模型、脚本、接口或机器人，把重复工作交给系统处理。', 'Choose the right model, script, API or bot for repetitive work.'],
+  '.method-step:nth-child(4) h3': ['验证沉淀', 'Validate and hand over'],
+  '.method-step:nth-child(4) p': ['核对数据和结果，留下模板、SOP、知识库和下一次可以复用的资产。', 'Check the data and leave templates, SOPs, knowledge and reusable assets.']
 });
+
+const cardEnglish = [
+  ['企业微信 AI 采购助手', 'WeCom AI procurement assistant'],
+  ['采购与供应商数据自动化', 'Procurement and supplier data automation'],
+  ['AI 应用盘点与绩效机制', 'AI adoption review and performance'],
+  ['HR 数据运营自动化', 'HR data operations automation'],
+  ['入职培训网站与知识平台', 'Onboarding site and knowledge platform'],
+  ['AI 任务评测工具链', 'AI task evaluation toolchain'],
+  ['自动化播报体系', 'Automated reporting system'],
+  ['AI 推进与团队带教', 'AI enablement and team coaching']
+];
+cardEnglish.forEach(([zh, en], i) => { languageMap[`.ai-work .work-grid .work-card:nth-child(${i + 1}) h3`] = [zh, en]; });
+
+const timelineEnglish = [
+  ['促佳集团', 'Cuijia Group'],
+  ['人事行政负责人 · 电商行业', 'Head of HR and administration · E-commerce'],
+  ['上海寻梦信息技术有限公司（拼多多）', 'Shanghai Xunmeng Information Technology (Pinduoduo)'],
+  ['HRBP · 互联网行业', 'HRBP · Internet'],
+  ['信德源金融有限公司', 'Xindeyuan Finance'],
+  ['培训与发展专员 · 金融行业', 'Learning and development specialist · Finance']
+];
+timelineEnglish.forEach(([zh, en]) => { languageMap[`[data-zh="${zh}"]`] = [zh, en]; });
+
+// Translate remaining standalone labels by exact text, so the page never mixes languages.
+const textTranslations = {
+  '代表性成果': 'Selected results', '工具箱': 'Toolkit', '项目与成果': 'Projects', '经历': 'Experience',
+  '采购—销售对接流程优化': 'Procurement–sales handover redesign', '绩效、人才盘点与继任梯队': 'Performance, talent review and succession',
+  '《采购新人第一课》': 'Procurement onboarding course', '人效、考勤与成本分析': 'People efficiency, attendance and cost analysis',
+  'AI 工作流与招聘初筛原型': 'AI workflow and recruiting prototype', '一键入职与入职登记 OCR': 'One-click onboarding and OCR registration',
+  '拼图式填表指南与问题提报规范': 'Visual form guide and issue intake standard'
+};
+const textOriginals = new Map();
+function translateUnmapped(lang) {
+  document.querySelectorAll('h1,h2,h3,h4,p,a,li,span,small').forEach(el => {
+    if (el.children.length) return;
+    if (Object.keys(languageMap).some(selector => { try { return el.matches(selector); } catch (_) { return false; } })) return;
+    const current = textOriginals.get(el) || el.textContent.trim();
+    if (!textOriginals.has(el)) textOriginals.set(el, current);
+    if (lang === 'en' && textTranslations[current]) el.textContent = textTranslations[current];
+    if (lang !== 'en') el.textContent = current;
+  });
+}
 const originalText = new Map();
 function setLanguage(lang) {
   document.body.classList.toggle('lang-en', lang === 'en');
@@ -93,6 +169,7 @@ function setLanguage(lang) {
       if (values[1].includes('\n')) el.innerHTML = (lang === 'en' ? values[1] : values[0]).replace('\n', '<br>');
     });
   });
+  translateUnmapped(lang);
   if (languageButton) {
     languageButton.textContent = lang === 'en' ? '中' : 'EN';
     languageButton.setAttribute('aria-pressed', String(lang === 'en'));
