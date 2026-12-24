@@ -31,39 +31,57 @@ if ('IntersectionObserver' in window && sectionLinks.length && sections.length) 
 // Bilingual presentation for the portfolio's primary navigation and content landmarks.
 const languageButton = document.querySelector('.lang-toggle');
 const languageMap = {
-  '.site-nav a:nth-child(1)': ['我是谁', 'About me'],
-  '.site-nav a:nth-child(2)': ['AI 工作现场', 'AI in practice'],
-  '.site-nav a:nth-child(3)': ['项目与成果', 'Projects'],
-  '.site-nav a:nth-child(4)': ['经历', 'Experience'],
-  '.site-nav a:nth-child(5)': ['下载简历', 'Download CV'],
-  '.site-nav a:nth-child(6)': ['联系', 'Contact'],
-  '.hero .kicker': ['人力资源管理 · AI系统 · 业务运营', 'HR management · AI systems · business operations'],
-  '.hero h1': ['把复杂工作，\n变成团队能继续使用的系统。', 'I turn complex work\ninto systems teams can keep using.'],
-  '.hero-lede': ['我是高向楠。我从人和业务现场出发，把重复、混乱、容易出错的工作，整理成看得懂、跑得通、交得出去的系统。', 'I am Gao Xiangnan. I turn repetitive, messy and error-prone work into systems that people can understand, run and hand over.'],
-  '.hero-proof span:last-child': ['把问题讲清楚，把结果留下来。', 'Make the problem clear. Leave a result behind.'],
-  '.button-primary': ['看我的 AI 工作现场', 'See my AI work'],
-  '.button-quiet': ['联系我 ↗', 'Get in touch ↗'],
-  '.note-top span:first-child': ['我的工作方式', 'MY APPROACH'],
-  '.note-chip': ['一个人 + AI = 可复用的系统', 'ONE PERSON + AI = A REUSABLE SYSTEM'],
-  '.hero-note p': ['先厘清问题，串联数据、流程和工具，沉淀团队可以继续使用的标准。', 'Clarify the problem, connect people, process and tools, then leave a standard the team can reuse.'],
-  '.metric-strip div:nth-child(1) span': ['条常态化自动化任务', 'ongoing automations'],
-  '.metric-strip div:nth-child(2) span': ['份标准化工作日报沉淀', 'standard work reports'],
-  '.metric-strip div:nth-child(3) span': ['单份报表自动产出', 'time to produce a report'],
-  '.metric-strip div:nth-child(4) span': ['套绩效、制度流程交付成果', 'performance and process deliverables'],
-  '#about .section-heading h2': ['我是谁', 'About me'],
-  '#ai-work .section-heading h2': ['AI 工作现场', 'AI in practice'],
-  '#ai-work .section-heading p': ['从发现问题，到做出工具，再让团队继续使用。', 'From finding the problem to building a tool the team can keep using.'],
-  '.method .section-heading h2': ['我的工作方法', 'How I work'],
-  '.method .section-heading p': ['先理解现场，再构建工具，最后留下能交接的成果。', 'Understand the context, build the tool, leave a handover-ready result.'],
-  '#experience .section-heading h2': ['经历', 'Experience'],
-  '#experience .section-heading p': ['从人才发展，到组织与业务系统。', 'From talent development to people and business systems.'],
-  '#delivery .section-heading h2': ['项目与成果', 'Projects'],
-  '#delivery .section-heading p': ['把真实问题做成可以交接、可以继续使用的成果。', 'Turning real problems into results people can hand over and keep using.'],
-  '#delivery .section-link': ['下载完整简历', 'Download full CV'],
-  '#contact .kicker': ['和我聊聊', 'LET\'S TALK'],
-  '#contact h2': ['如果你正在寻找一个\n能把问题落到系统里的人', 'If you need someone\nwho can turn problems into systems'],
-  '.contact-info p': ['人力资源管理 · AI 流程改造 · 业务数据运营', 'HR management · AI workflow design · business data operations']
+  '.site-nav a:nth-child(1)': ['����˭', 'About me'],
+  '.site-nav a:nth-child(2)': ['AI �����ֳ�', 'AI in practice'],
+  '.site-nav a:nth-child(3)': ['��Ŀ��ɹ�', 'Projects'],
+  '.site-nav a:nth-child(4)': ['����', 'Experience'],
+  '.site-nav a:nth-child(5)': ['���ؼ���', 'Download CV'],
+  '.site-nav a:nth-child(6)': ['��ϵ', 'Contact'],
+  '.hero .kicker': ['������Դ���� �� AIϵͳ �� ҵ����Ӫ', 'HR management �� AI systems �� business operations'],
+  '.hero h1': ['�Ѹ��ӹ�����\n����Ŷ��ܼ���ʹ�õ�ϵͳ��', 'I turn complex work\ninto systems teams can keep using.'],
+  '.hero-lede': ['���Ǹ���骡��Ҵ��˺�ҵ���ֳ����������ظ������ҡ����׳����Ĺ����������ɿ��ö����ܵ�ͨ�����ó�ȥ��ϵͳ��', 'I am Gao Xiangnan. I turn repetitive, messy and error-prone work into systems that people can understand, run and hand over.'],
+  '.hero-proof span:last-child': ['�����⽲������ѽ����������', 'Make the problem clear. Leave a result behind.'],
+  '.button-primary': ['���ҵ� AI �����ֳ�', 'See my AI work'],
+  '.button-quiet': ['��ϵ�� �J', 'Get in touch �J'],
+  '.note-top span:first-child': ['�ҵĹ�����ʽ', 'MY APPROACH'],
+  '.note-chip': ['һ���� + AI = �ɸ��õ�ϵͳ', 'ONE PERSON + AI = A REUSABLE SYSTEM'],
+  '.hero-note p': ['���������⣬�������ݡ����̺͹��ߣ������Ŷӿ��Լ���ʹ�õı�׼��', 'Clarify the problem, connect people, process and tools, then leave a standard the team can reuse.'],
+  '.metric-strip div:nth-child(1) span': ['����̬���Զ�������', 'ongoing automations'],
+  '.metric-strip div:nth-child(2) span': ['�ݱ�׼�������ձ�����', 'standard work reports'],
+  '.metric-strip div:nth-child(3) span': ['���ݱ����Զ�����', 'time to produce a report'],
+  '.metric-strip div:nth-child(4) span': ['�׼�Ч���ƶ����̽����ɹ�', 'performance and process deliverables'],
+  '#about .section-heading h2': ['����˭', 'About me'],
+  '#ai-work .section-heading h2': ['AI �����ֳ�', 'AI in practice'],
+  '#ai-work .section-heading p': ['�ӷ������⣬���������ߣ������ŶӼ���ʹ�á�', 'From finding the problem to building a tool the team can keep using.'],
+  '.method .section-heading h2': ['�ҵĹ�������', 'How I work'],
+  '.method .section-heading p': ['�������ֳ����ٹ������ߣ���������ܽ��ӵĳɹ���', 'Understand the context, build the tool, leave a handover-ready result.'],
+  '#experience .section-heading h2': ['����', 'Experience'],
+  '#experience .section-heading p': ['���˲ŷ�չ������֯��ҵ��ϵͳ��', 'From talent development to people and business systems.'],
+  '#delivery .section-heading h2': ['��Ŀ��ɹ�', 'Projects'],
+  '#delivery .section-heading p': ['����ʵ�������ɿ��Խ��ӡ����Լ���ʹ�õĳɹ���', 'Turning real problems into results people can hand over and keep using.'],
+  '#delivery .section-link': ['������������', 'Download full CV'],
+  '#contact .kicker': ['��������', 'LET\'S TALK'],
+  '#contact h2': ['���������Ѱ��һ��\n�ܰ������䵽ϵͳ�����', 'If you need someone\nwho can turn problems into systems'],
+  '.contact-info p': ['������Դ���� �� AI ���̸��� �� ҵ��������Ӫ', 'HR management �� AI workflow design �� business data operations']
 };
+Object.assign(languageMap, {
+  '#results-title': ['�����Գɹ�', 'Selected results'],
+  '.selected-results .section-heading p': ['������˵������ΰѹ������ɿ����е�ϵͳ��', 'A few numbers that show how I turn work into systems people can run.'],
+  '.results-grid article:nth-child(1) h3': ['���ĸ�λ��Ƹ', 'Core roles filled'],
+  '.results-grid article:nth-child(1) p': ['������ȷ�ϡ�ɸѡ����ְ���γɿɸ��õ���Ƹ�ջ���', 'A repeatable hiring loop from intake and screening to onboarding.'],
+  '.results-grid article:nth-child(2) h3': ['�������е��Զ�������', 'Automations still running'],
+  '.results-grid article:nth-child(2) p': ['�����ձ������ѡ����ݷַ��������ȶ��Լ�顣', 'Daily reports, reminders, data delivery and workflow checks.'],
+  '.results-grid article:nth-child(3) h3': ['���ݱ����Զ�����', 'Report production time'],
+  '.results-grid article:nth-child(3) p': ['ͨ��ȡ������ϴ��У���ģ�廯�������ظ�������', 'Data extraction, cleaning, validation and templates reduce repetitive work.'],
+  '.toolkit .section-heading p': ['�Ұѹ��߷Ž�ҵ���ﾳ������ǳ�Ϊ������һ���֡�', 'I place tools inside the business context so they become part of the work.'],
+  '.toolkit-grid article:nth-child(1) h3': ['������Դ����', 'People operations'],
+  '.toolkit-grid article:nth-child(1) p': ['��Ƹ����Ч����ѵ��Ա����ϵ����֯�̵㡣', 'Hiring, performance, learning, employee relations and organization reviews.'],
+  '.toolkit-grid article:nth-child(2) h3': ['����������', 'Data and process'],
+  '.toolkit-grid article:nth-child(2) p': ['Python��Excel���ӿ�ȡ������ϴ��������У�顣', 'Python, Excel, API data, cleaning, analysis and validation.'],
+  '.toolkit-grid article:nth-child(3) h3': ['AI ���Զ���', 'AI and automation'],
+  '.toolkit-grid article:nth-child(3) p': ['��ҵ΢�Ż����ˡ��Զ�������֪ʶ����ģ�͵��á�', 'WeCom bots, scheduled automation, knowledge bases and model workflows.'],
+  '.method-flow': ['�����ֳ� �� ������� �� �������� �� У���� �� ���¿ɸ����ʲ�', 'Understand context �� map the process �� build the tool �� validate the result �� leave a reusable asset']
+});
 const originalText = new Map();
 function setLanguage(lang) {
   document.body.classList.toggle('lang-en', lang === 'en');
@@ -76,9 +94,9 @@ function setLanguage(lang) {
     });
   });
   if (languageButton) {
-    languageButton.textContent = lang === 'en' ? '中' : 'EN';
+    languageButton.textContent = lang === 'en' ? '��' : 'EN';
     languageButton.setAttribute('aria-pressed', String(lang === 'en'));
-    languageButton.setAttribute('aria-label', lang === 'en' ? '切换到中文' : 'Switch to English');
+    languageButton.setAttribute('aria-label', lang === 'en' ? '�л�������' : 'Switch to English');
   }
   try { localStorage.setItem('portfolio-language', lang); } catch (_) {}
 }
