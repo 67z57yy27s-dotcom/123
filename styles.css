@@ -203,3 +203,11 @@ body { background: var(--paper-warm); }
 .contact-panel { position: relative; }
 .contact-panel::after { content: ""; position: absolute; right: 5%; bottom: 1.2rem; width: 180px; height: 52px; border-bottom: 2px solid var(--line-blue); border-radius: 0 0 60% 40%; transform: rotate(5deg); opacity: .7; }
 @media (max-width: 800px) { .hero { min-height: auto; padding-top: 5rem; } .hero::after { left: 0; width: 82%; bottom: 1rem; } .timeline-item.current::before { left: -.5rem; } }
+
+.header-tools { display: flex; align-items: center; gap: .65rem; }
+.lang-toggle { border: 1px solid var(--line-blue); background: transparent; color: var(--line-blue); padding: .38rem .58rem; font: inherit; font-size: .78rem; font-weight: 800; cursor: pointer; }
+.lang-toggle:hover { background: var(--line-blue); color: white; }
+body.lang-en { letter-spacing: .005em; }
+body.lang-en .hero h1 { max-width: 13ch; letter-spacing: -.045em; }
+@media (max-width: 800px) { .header-tools { gap: .45rem; } }
+
