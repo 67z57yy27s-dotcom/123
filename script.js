@@ -131,9 +131,13 @@ const cardEnglish = [
   ['入职培训网站与知识平台', 'Onboarding site and knowledge platform'],
   ['AI 任务评测工具链', 'AI task evaluation toolchain'],
   ['自动化播报体系', 'Automated reporting system'],
-  ['AI 推进与团队带教', 'AI enablement and team coaching']
+  ['AI 推进与团队带教', 'AI enablement and team coaching'],
+  ['会议室预约自动通报系统', 'Meeting room booking notifications'],
+  ['入离职自动播报', 'Onboarding and offboarding broadcasts']
 ];
 cardEnglish.forEach(([zh, en], i) => { languageMap[`.ai-work .work-grid .work-card:nth-child(${i + 1}) h3`] = [zh, en]; });
+languageMap['.ai-work .work-grid .work-card:nth-child(9) p'] = ['用 AI 和自动化读取会议室预约信息，按预约时间、会议室和使用人生成通报，自动提醒相关人员，减少冲突和人工逐条通知。', 'Use AI and automation to read room bookings, generate notices by time, room and host, and reduce conflicts and manual messages.'];
+languageMap['.ai-work .work-grid .work-card:nth-child(10) p'] = ['把入职、离职和异动信息接入自动播报流程，按部门和责任人推送关键节点，让档案、权限、设备和交接动作及时触发。', 'Connect onboarding, offboarding and transfer data to automated broadcasts, so records, access, equipment and handover actions are triggered on time.'];
 
 const timelineEnglish = [
   ['促佳集团', 'Cuijia Group'],
